@@ -1,0 +1,7 @@
+ipykernel
+groq
+numpy
+pandas
+Tensorflow
+requests
+dotenv
