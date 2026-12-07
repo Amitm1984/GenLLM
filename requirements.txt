@@ -5,3 +5,5 @@ pandas
 Tensorflow
 requests
 dotenv
+tiktoken
+langchain
