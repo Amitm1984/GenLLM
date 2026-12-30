@@ -7,3 +7,9 @@ requests
 dotenv
 tiktoken
 langchain
+
+
+langchain-core
+langchain-groq
+python-dotenv
+sentence-transformers
